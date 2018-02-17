@@ -1,3 +1,3 @@
 Welcome to the JBookLibrary wiki!
 
-![Main screen](C:\temp\main 1.png)
+![Main desk screen](https://drive.google.com/open?id=123PxH9ZVHNi_ZUAgeTqb_IooPBfSYyW4)
